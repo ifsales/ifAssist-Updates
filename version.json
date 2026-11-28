@@ -1,24 +1,24 @@
 {
     "produto":  "IfAssist",
-    "versao":  "6.3.0.0",
-    "data":  "2026-11-27",
-    "titulo":  "IfAssist 6.3.0.0",
-    "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.3.0.0/IfAssist_Setup_6.3.0.0.exe",
-    "arquivo":  "IfAssist_Setup_6.3.0.0.exe",
-    "sha256":  "2d24a440a49f3664e482ed6e4fe71aba31c9dd77a75fdf05bfb4bb3cc8255c1b",
+    "versao":  "6.4.0.0",
+    "data":  "2026-11-28",
+    "titulo":  "IfAssist 6.4.0.0",
+    "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.4.0.0/IfAssist_Setup_6.4.0.0.exe",
+    "arquivo":  "IfAssist_Setup_6.4.0.0.exe",
+    "sha256":  "3ee4bce1f97d36b93a483e4286a80f6ff3320922eabcbe37a73110f2bde81775",
     "portable":  {
-                     "arquivo":  "IfAssist_Portable_6.3.0.0.zip",
-                     "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.3.0.0/IfAssist_Portable_6.3.0.0.zip",
-                     "sha256":  "60aee84f00b915f16916ae025641e9a66c2c33e0437e31b3a6489b440af5b1a0"
+                     "arquivo":  "IfAssist_Portable_6.4.0.0.zip",
+                     "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.4.0.0/IfAssist_Portable_6.4.0.0.zip",
+                     "sha256":  "01876cdc394ba10e501ad9df4ec607c9e3210d0b638b7be0d1ad83c469bc6188"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Orquestrador (F7): equipes de IAs num canvas, com coordenador, tarefas em paralelo e consolidação",
-                      "Modelo por nível da tarefa: básico (Haiku), padrão (Sonnet), avançado, revisão e coordenação (Opus); Fable só com confirmação",
-                      "Nada se perde ao parar: relatório de cada fluxo (botão Relatório) e \"Continuar um fluxo...\" para retomar qualquer fluxo salvo já executando",
-                      "Avisos antes de perder trabalho em Planejar e executar, Planejar de novo, Consolidar, Parar tudo, Encerrar e Desfazer",
-                      "Agentes só de leitura consultam os MCPs (ex.: SIP), com aprovação na tela",
-                      "Modo Escritório e várias janelas do IfAssist ao mesmo tempo",
-                      "Correções: retomada com \"Session ID already in use\", Consolidar com plano pendente, Access violation em perguntas de agentes"
+                      "Orquestrador: medidor de uso de cada conta (sessão de 5 h e semana) no topo",
+                      "Turnos por agente (20, 50, 100 ou sem limite) e opção \"Decidir pelo recomendado (não perguntar)\"",
+                      "O coordenador abre tarefas novas para as pendências; fluxo continuado segue coordenado",
+                      "Recados entre agentes podem abrir turno em paralelo; \"Passar para outro agente\" numa tarefa rodando",
+                      "Escritório: modelo na placa da mesa, cor da camisa por IA e modelo, e legenda",
+                      "Menos tokens: sessão nova acima de 120 mil, recados sem turno próprio, só os MCPs escolhidos, plano enxuto",
+                      "Correções: tempo limite do turno conta só silêncio da IA, recados não lidos salvos ao fechar, mensagem ao coordenador responde na hora, aviso repetido no limite de turnos, troca de agente em tarefa parada"
                   ]
 }
