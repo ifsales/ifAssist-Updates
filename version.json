@@ -1,19 +1,21 @@
 {
     "produto":  "IfAssist",
-    "versao":  "6.10.0.0",
-    "data":  "2026-12-01",
-    "titulo":  "IfAssist 6.10.0.0",
-    "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.10.0.0/IfAssist_Setup_6.10.0.0.exe",
-    "arquivo":  "IfAssist_Setup_6.10.0.0.exe",
-    "sha256":  "b180efa74ddd3dcd1a8b3fd3eed99e63d1a550271bd91922a9e0196a56909f51",
+    "versao":  "6.12.0.0",
+    "data":  "2026-12-14",
+    "titulo":  "IfAssist 6.12.0.0",
+    "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.12.0.0/IfAssist_Setup_6.12.0.0.exe",
+    "arquivo":  "IfAssist_Setup_6.12.0.0.exe",
+    "sha256":  "528d8c6a6565d54205cc2ade53e31066046e576875360b9c56a1e64c47aa035e",
     "portable":  {
-                     "arquivo":  "IfAssist_Portable_6.10.0.0.zip",
-                     "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.10.0.0/IfAssist_Portable_6.10.0.0.zip",
-                     "sha256":  "2d79cceb836d4fc66104285dc3cd2c523ab8803867d9841e9066f6f7b2694d3b"
+                     "arquivo":  "IfAssist_Portable_6.12.0.0.zip",
+                     "download":  "https://github.com/ifsales/ifAssist-Updates/releases/download/v6.12.0.0/IfAssist_Portable_6.12.0.0.zip",
+                     "sha256":  "80536dfc252c28c8303de750438639aafda1f1a2ab55937500b21c4cfed69e05"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Orquestrador: Duplicar agente (exceto o coordenador) no menu do card e na tela ampliada",
+                      "Uso de cada conta (sessão e semana) acompanha os terminais, atualizado a cada minuto de atividade",
+                      "Da 6.11.0: barra de uso no topo do Terminal, igual à do Orquestrador",
+                      "Da 6.10.0: Duplicar agente (exceto o coordenador) no menu do card e na tela ampliada",
                       "Orquestrador: modelo do Claude escolhido por agente (Fable só com a opção marcada)",
                       "Da 6.9.0: skills, padrões do projeto (CLAUDE.md/AGENTS.md, memórias), Qualidade máxima e tarefa de fechamento",
                       "Da 6.8.x: ações do agente na tela ampliada e cópia de segurança mais robusta"
